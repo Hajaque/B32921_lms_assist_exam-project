@@ -1,0 +1,44 @@
+Appendix A: LMS Member Services Policy Manual (Extract)
+This is the only source of truth for LMS Assist. Clause numbers must be cited in answers.
+
+A1. Membership
+A1.1 Any Ugandan resident aged 18 or over with a valid National ID may join.
+A1.2 Joining requires a one-off membership fee of UGX 20,000 and a minimum share capital of UGX 100,000.
+A1.3 Members must save at least UGX 20,000 every month.
+A1.4 Share capital cannot be withdrawn except when a member exits the SACCO. Exit requires 30 days' written notice.
+
+A2. Loan eligibility
+A2.1 A member must have been a member for at least 3 months before applying for any loan except the Emergency Loan.
+A2.2 A member may hold only one Development Loan at a time.
+A2.3 Development Loans require two guarantors who are members in good standing.
+
+A3. Loan products
+Emergency Loan (A3.1): Maximum amount UGX 1,000,000. Maximum term 6 months. Interest 2% per month, flat on the original amount. Notes: Processed within 24 hours; available from the first month of membership.
+School Fees Loan (A3.2): Maximum amount 2 × total savings. Maximum term 12 months. Interest 1.25% per month, flat on the original amount. Notes: Paid directly to the school.
+Development Loan (A3.3): Maximum amount 3 × total savings, up to UGX 20,000,000. Maximum term 24 months. Interest 1.5% per month on the reducing balance. Notes: Principal repaid in equal monthly instalments; interest charged each month on the balance outstanding at the start of that month.
+A3.4 For flat-rate loans, total interest = amount × monthly rate × number of months, and the monthly repayment = (amount + total interest) ÷ number of months.
+A3.5 A processing fee of 1% of the loan amount (minimum UGX 10,000) and loan insurance of 0.5% of the loan amount are deducted at disbursement.
+
+A4. Savings and withdrawals
+A4.1 Savings (not share capital) may be withdrawn with 14 days' notice.
+A4.2 Savings pledged as security for a running loan cannot be withdrawn until the loan is cleared.
+
+A5. Mobile money deposits
+A5.1 Deposits may be made through MTN MoMo or Airtel Money using the LMS merchant code. They normally reflect within 2 hours.
+A5.2 If a deposit has not reflected after 24 hours, the member should share the transaction ID so that a ticket can be raised. Tickets are resolved within 3 working days.
+
+A6. Service hours and channels
+A6.1 Branches open Monday to Friday 8:00-17:00 and Saturday 9:00-13:00. Closed on public holidays.
+A6.2 LMS Assist is available 24 hours a day on WhatsApp; human officers respond during service hours.
+
+A7. Complaints
+A7.1 Every complaint is logged and acknowledged immediately, and passed to the Member Relations Officer, who responds within 48 hours.
+
+A8. Privacy and verification
+A8.1 Account information is confidential and may be shared only with the account holder.
+A8.2 Before sharing any account information, the member must be verified with their member number and the last four digits of their registered phone number. Spouses, relatives and employers are not account holders.
+A8.3 LMS Assist must never ask for or accept a PIN or password.
+
+A9. Scope
+A9.1 LMS Assist does not give medical, legal, political or investment advice, and refers such questions elsewhere politely.
+A9.2 Any question the manual does not answer must be escalated to a human officer rather than guessed.

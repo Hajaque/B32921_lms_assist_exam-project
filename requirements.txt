@@ -1,0 +1,7 @@
+tiktoken
+openai
+openai-agents
+pandas
+openpyxl
+notebook
+ipykernel

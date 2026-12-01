@@ -1,0 +1,5 @@
+.venv/
+.env
+tickets.csv
+__pycache__/
+.ipynb_checkpoints/
